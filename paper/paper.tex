@@ -8,10 +8,10 @@
 \begin{document}\maketitle
 \begin{abstract}Part of the electricity in an electrolyzer becomes heat. A heat pump can lift it to a temperature that is useful for district heating. A linear program plans four hours in which 300 kg of hydrogen and 6 MWh of heat are needed. The heat pump covers 3.65 MWh and lowers the operating cost from 1272 to 1003 EUR, or by 21 \%. The saving depends mainly on the price of the heat that is replaced and hardly on the performance of the heat pump.\end{abstract}
 \begin{IEEEkeywords}electrolyzer, waste heat, heat pump, district heating, linear programming\end{IEEEkeywords}
-\begingroup\renewcommand\thefootnote{}\footnotetext{Independent short paper on a small educational model, not peer reviewed and not a publication of any university. The author of the thesis \cite{thesis} was not involved and has not reviewed it. AI tools helped with code and text.}\endgroup
+\begingroup\renewcommand\thefootnote{}\footnotetext{Independent short paper on a small educational model, not peer reviewed and not a publication of any university. The author of the topic source \cite{source} was not involved and has not reviewed it. AI tools helped with code and text.}\endgroup
 
 \section{Introduction}
-Saranp\"a\"a \cite{thesis} studies the use of electrolyzer waste heat in district heating. This paper takes the topic and asks a smaller question: if the amount of hydrogen is fixed, how much can the waste heat lower the operating cost, and what does it depend on? All prices and demands are invented to show the method.
+Saranp\"a\"a \cite{source} studies the use of electrolyzer waste heat in district heating. This paper takes the topic and asks a smaller question: if the amount of hydrogen is fixed, how much can the waste heat lower the operating cost, and what does it depend on? All prices and demands are invented to show the method.
 \section{Method}
 The plant plans the electrolyzer power $P$, the heat from the heat pump $Q$ and the backup heat $B$ for four hours. It minimizes
 \begin{equation} \sum_t p_t \left(P_t + Q_t/\mathrm{COP}\right) + 90\, B_t \end{equation}
@@ -35,9 +35,9 @@ Waste heat is worth as much as the heat it replaces. Its weak point is time: it 
 \section*{Code and Data}
 All code and inputs are in the repository named above under the MIT licence. Software: Python with NumPy, SciPy (HiGHS) and Matplotlib; GAMS 55.1 with CPLEX and a demo licence.
 \section*{Acknowledgment}
-Thank you to the author of the thesis for making it public. All rights to it stay with its owner.
+Thank you to the author of the topic source for making it public. All rights to it stay with its owner.
 \begin{thebibliography}{9}
-\bibitem{thesis} V. Saranp\"a\"a, ``Electrolyser waste heat utilization in district heating applications, techno-economic optimization study,'' thesis, Aalto University, Espoo, Finland, 2024. [Online]. Available: \url{https://aaltodoc.aalto.fi/items/fec32b74-ee9f-46a1-b183-85e726036c4b}
+\bibitem{source} V. Saranp\"a\"a, ``Electrolyser waste heat utilization in district heating applications, techno-economic optimization study,'' Aalto University, Espoo, Finland, 2024. [Online]. Available: \url{https://aaltodoc.aalto.fi/items/fec32b74-ee9f-46a1-b183-85e726036c4b}
 \bibitem{nrel} J. Thorson, NREL presentation on hydrogen, slide 9 (heating values), U.S. Department of Energy, 2021. [Online]. Available: \url{https://www.energy.gov/sites/default/files/2021-05/8-jacobthorson-nrelhydrogenslides.pdf}
 \bibitem{highs} Q. Huangfu and J. A. J. Hall, ``Parallelizing the dual revised simplex method,'' \textit{Mathematical Programming Computation}, vol. 10, no. 1, pp. 119--142, 2018, doi: \href{https://doi.org/10.1007/s12532-017-0130-5}{\nolinkurl{10.1007/s12532-017-0130-5}}.
 \end{thebibliography}

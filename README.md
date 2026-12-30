@@ -21,7 +21,7 @@
 An original, small linear optimization model explores how an electrolyzer and
 a heat pump can serve a district-heating demand while producing a fixed amount
 of hydrogen. All inputs are synthetic; this is an educational example, **not a
-validated design, measured plant, reproduction of a thesis, or investment
+validated design, measured plant, reproduction of a published study, or investment
 recommendation**.
 
 ![Animated chart: electrolyzer power and heat supply in four hours with different power prices](figures/animation.gif)
@@ -165,13 +165,13 @@ performance nor establishes commercial feasibility.
 
 ## Where the question comes from
 
-Topical inspiration: Vilma Saranpää, *Electrolyser waste heat utilization in
+Topic source: Vilma Saranpää, *Electrolyser waste heat utilization in
 district heating applications, techno-economic optimization study*, Aalto
 University, 2024. [University record](https://aaltodoc.aalto.fi/items/fec32b74-ee9f-46a1-b183-85e726036c4b).
 Thanks to the author for research on the topic. The university record states
-that commercial use of the thesis is prohibited. This project does not copy
+that commercial use of that work is prohibited. This project does not copy
 its text, code, figures, datasets, or reported results, and does not claim
-rights to the thesis. The equations, implementation, and synthetic example
+rights to it. The equations, implementation, and synthetic example
 here are independently formulated. The source is not evidence that these
 assumptions or outputs are valid.
 
@@ -181,7 +181,7 @@ Project portfolio credit: [Rajat Kumar (ORCID 0009-0009-8115-8099)](https://orci
 
 Rajat Kumar is the copyright holder of the original project code. GitHub
 Copilot assisted with code and documentation drafting, execution, and
-verification. Saranpää's thesis is topical inspiration, not a software or
+verification. The work of Saranpää is the topic source, not a software or
 data contribution to this project.
 
 The following tools were actually used during development or verification
@@ -222,5 +222,5 @@ project's MIT license does not replace them.
 
 The [MIT License](LICENSE) applies to the original project code, copyright
 2026 Rajat Kumar. Third-party material and dependencies retain their own rights
-and licenses. Do not treat the thesis citation as granting commercial-use
+and licenses. Do not treat the citation as granting commercial-use
 rights.

@@ -215,12 +215,6 @@ project's MIT license does not replace them.
 - [How much electricity does iron from hydrogen need?](https://github.com/errajat060/hydrogen-dri-steel-balance)
 - [How big must a solar and hydrogen island grid be?](https://github.com/errajat060/solar-hydrogen-microgrid-sizing)
 
-## How to cite
-
-R. Kumar, "Can the waste heat of an electrolyzer warm homes?," 2026. [Online]. Available: https://github.com/errajat060/electrolyzer-waste-heat-district-energy
-
-Author: Rajat Kumar, ORCID [0009-0009-8115-8099](https://orcid.org/0009-0009-8115-8099). You can also use the **Cite this repository** button on the right of the GitHub page.
-
 ## Licence
 
 The [MIT License](LICENSE) applies to the original project code, copyright

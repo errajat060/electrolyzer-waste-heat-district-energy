@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: software
-title: "Electrolyzer waste heat for district energy"
+title: "Can the waste heat of an electrolyzer warm homes?"
 authors:
   - family-names: Kumar
     given-names: Rajat

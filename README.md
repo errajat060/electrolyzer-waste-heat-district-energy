@@ -1,4 +1,4 @@
-# Electrolyzer waste heat for district energy
+# Can the waste heat of an electrolyzer warm homes?
 
 **Rajat Kumar**, M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg
 
@@ -210,14 +210,14 @@ project's MIT license does not replace them.
 
 ## The other small models in this series
 
-- [How does compressed hydrogen warm during vessel refueling?](https://github.com/errajat060/compressed-hydrogen-bunkering)
-- [Offshore wind to hydrogen: water-aware dispatch](https://github.com/errajat060/offshore-wind-hydrogen-water)
-- [Hydrogen direct reduction: a simplified balance](https://github.com/errajat060/hydrogen-dri-steel-balance)
-- [Solar–hydrogen microgrid sizing](https://github.com/errajat060/solar-hydrogen-microgrid-sizing)
+- [Why does a hydrogen vessel get hot when it is filled?](https://github.com/errajat060/compressed-hydrogen-bunkering)
+- [Can an offshore wind plant make hydrogen and its own water?](https://github.com/errajat060/offshore-wind-hydrogen-water)
+- [How much electricity does iron from hydrogen need?](https://github.com/errajat060/hydrogen-dri-steel-balance)
+- [How big must a solar and hydrogen island grid be?](https://github.com/errajat060/solar-hydrogen-microgrid-sizing)
 
 ## How to cite
 
-R. Kumar, "Electrolyzer waste heat for district energy," 2026. [Online]. Available: https://github.com/errajat060/electrolyzer-waste-heat-district-energy
+R. Kumar, "Can the waste heat of an electrolyzer warm homes?," 2026. [Online]. Available: https://github.com/errajat060/electrolyzer-waste-heat-district-energy
 
 Author: Rajat Kumar, ORCID [0009-0009-8115-8099](https://orcid.org/0009-0009-8115-8099). You can also use the **Cite this repository** button on the right of the GitHub page.
 

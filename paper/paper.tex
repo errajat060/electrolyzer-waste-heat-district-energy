@@ -1,0 +1,46 @@
+\documentclass[conference,a4paper]{IEEEtran}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{newtxtext,newtxmath,microtype,amsmath,booktabs,graphicx,textcomp,xcolor,listings,xurl,adjustbox,cite,placeins}
+\usepackage[hidelinks]{hyperref}\hypersetup{pdftitle={Can the waste heat of an electrolyzer warm homes?},pdfauthor={Rajat Kumar}}\urlstyle{same}
+\lstset{basicstyle=\ttfamily\scriptsize,breaklines=true,columns=fullflexible,keepspaces=true,frame=single,rulecolor=\color{gray!50},commentstyle=\color{gray!80!black},upquote=true,showstringspaces=false}
+\emergencystretch=1.5em
+\title{Can the waste heat of an electrolyzer warm homes?}
+\author{\IEEEauthorblockN{Rajat Kumar}\IEEEauthorblockA{M.Sc. student in Power Engineering\\Brandenburg University of Technology Cottbus-Senftenberg, Germany\\\url{https://github.com/errajat060/electrolyzer-waste-heat-district-energy}\\30 December 2026}}
+\begin{document}\maketitle
+\begin{abstract}Part of the electricity in an electrolyzer becomes heat. A heat pump can lift it to a temperature that is useful for district heating. A linear program plans four hours in which 300 kg of hydrogen and 6 MWh of heat are needed. The heat pump covers 3.65 MWh and lowers the operating cost from 1272 to 1003 EUR, or by 21 \%. The saving depends mainly on the price of the heat that is replaced and hardly on the performance of the heat pump.\end{abstract}
+\begin{IEEEkeywords}electrolyzer, waste heat, heat pump, district heating, linear programming\end{IEEEkeywords}
+\begingroup\renewcommand\thefootnote{}\footnotetext{Independent short paper on a small educational model, not peer reviewed and not a publication of any university. The author of the thesis \cite{thesis} was not involved and has not reviewed it. AI tools helped with code and text.}\endgroup
+
+\section{Introduction}
+Saranp\"a\"a \cite{thesis} studies the use of electrolyzer waste heat in district heating. This paper takes the topic and asks a smaller question: if the amount of hydrogen is fixed, how much can the waste heat lower the operating cost, and what does it depend on? All prices and demands are invented to show the method.
+\section{Method}
+The plant plans the electrolyzer power $P$, the heat from the heat pump $Q$ and the backup heat $B$ for four hours. It minimizes
+\begin{equation} \sum_t p_t \left(P_t + Q_t/\mathrm{COP}\right) + 90\, B_t \end{equation}
+with the power price $p$ in EUR/MWh. In every hour
+\begin{align} Q_t + B_t &= D_t, \\ Q_t\left(1 - 1/\mathrm{COP}\right) &\le 0.8\, P_t \left(1 - 39.4/52\right). \end{align}
+The electrolyzer needs 52 kWh/kg. Hydrogen keeps 39.4 kWh/kg (higher heating value \cite{nrel}), and 80 \% of the difference is assumed to be usable heat. The COP is 3. The electrolyzer has 6 MW and the heat pump 2 MW. Prices are 35, 90, 45 and 70 EUR/MWh, and the heat demand $D$ is 1.2, 1.8, 1.4 and 1.6 MW. The hydrogen adds up to exactly 300 kg. HiGHS \cite{highs} solves the program.
+\section{Results and Discussion}
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{figure.png}\caption{Heat supply in every hour, and operating cost with and without the heat pump.}\end{figure}
+\begin{table}[t]\centering\caption{Cost of four hours in EUR, backup price in EUR/MWh, pump heat in MWh}\footnotesize\begin{adjustbox}{max width=\columnwidth}\begin{tabular}{rrrrr}\toprule COP & backup price & no pump & with pump & pump heat \\ \midrule 3 & 90 & 1272 & 1003 & 3.65 \\ 2 & 90 & 1272 & 1014 & 4.00 \\ 5 & 90 & 1272 & 993 & 3.47 \\ 3 & 30 & 912 & 862 & 3.65 \\ 3 & 50 & 1032 & 909 & 3.65 \\ 3 & 140 & 1572 & 1110 & 3.99 \\ \bottomrule\end{tabular}\end{adjustbox}\end{table}
+The electrolyzer runs at full power in the two cheapest hours and stops at 90 EUR/MWh. In that hour there is no waste heat, and backup heat has to cover the demand (Fig.~1). In hours 1 and 3 the heat pump covers everything.
+
+The saving is 269 EUR. Table~I shows what it depends on. If backup heat costs 30 instead of 90 EUR/MWh, the saving shrinks to 50 EUR. A COP of 5 instead of 3 adds only 11 EUR. With a high COP the pump also delivers less heat, because it adds less electricity to the same waste heat.
+
+At a backup price of 140 EUR/MWh the pump delivers more heat than at 90. The plan then moves some hydrogen to a more expensive hour to have waste heat there.
+\section{Verification}
+The same problem is written in GAMS and solved with CPLEX. Python and GAMS find the same plan and the same cost. The tests check the balances, the limits and the hydrogen target.
+\section{Limitations}
+Only four hours are modelled. Temperatures, heat storage, network losses, start-up and minimum load are missing. The cost of the heat pump is not included, so the saving does not show whether it pays off.
+\section{Conclusion}
+Waste heat is worth as much as the heat it replaces. Its weak point is time: it exists only while the electrolyzer runs. The next step is a heat storage and the investment cost of the heat pump.
+\section*{Code and Data}
+All code and inputs are in the repository named above under the MIT licence. Software: Python with NumPy, SciPy (HiGHS) and Matplotlib; GAMS 55.1 with CPLEX and a demo licence.
+\section*{Acknowledgment}
+Thank you to the author of the thesis for making it public. All rights to it stay with its owner.
+\begin{thebibliography}{9}
+\bibitem{thesis} V. Saranp\"a\"a, ``Electrolyser waste heat utilization in district heating applications, techno-economic optimization study,'' thesis, Aalto University, Espoo, Finland, 2024. [Online]. Available: \url{https://aaltodoc.aalto.fi/items/fec32b74-ee9f-46a1-b183-85e726036c4b}
+\bibitem{nrel} J. Thorson, NREL presentation on hydrogen, slide 9 (heating values), U.S. Department of Energy, 2021. [Online]. Available: \url{https://www.energy.gov/sites/default/files/2021-05/8-jacobthorson-nrelhydrogenslides.pdf}
+\bibitem{highs} Q. Huangfu and J. A. J. Hall, ``Parallelizing the dual revised simplex method,'' \textit{Mathematical Programming Computation}, vol. 10, no. 1, pp. 119--142, 2018, doi: \href{https://doi.org/10.1007/s12532-017-0130-5}{\nolinkurl{10.1007/s12532-017-0130-5}}.
+\end{thebibliography}
+\clearpage\onecolumn\appendices
+\section{GAMS model}\lstinputlisting{../gams/dispatch.gms}
+\end{document}

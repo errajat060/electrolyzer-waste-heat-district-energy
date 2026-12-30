@@ -13,7 +13,9 @@ def study():
     r, b = run(), run(pump=0); q = r['dispatch']; hours = [f'Hour {k} ({p} EUR)' for k, p in enumerate(PRICE, 1)]; save = lambda c, h: run(c, h, 0)['total_cost_eur'] - run(c, h)['total_cost_eur']
     cops, back = [2, 2.5, 3, 3.5, 4, 4.5, 5, 6], list(range(20, 141, 10)); val = [[save(c, h) for c in cops] for h in back]
     pct = 100*(1 - r['total_cost_eur']/b['total_cost_eur'])
-    return dict(repo='electrolyzer-waste-heat-district-energy', title='Can the waste heat of an electrolyzer warm homes?',
+    return dict(repo='electrolyzer-waste-heat-district-energy', thanks='Thank you to the author. I took only the topic from this thesis. The model, the numbers and the text here are my own.',
+      refs=[('Vilma Saranpää', 'Electrolyser waste heat utilization in district heating applications, techno-economic optimization study', 'Thesis, Aalto University, 2024', 'https://aaltodoc.aalto.fi/items/fec32b74-ee9f-46a1-b183-85e726036c4b')],
+      title='Can the waste heat of an electrolyzer warm homes?',
       lead='Part of the electricity in an electrolyzer ends up as heat. A heat pump could make it warm enough for district heating. I plan four hours to see what that saves.',
       guess=('the hydrogen amount is fixed. Can the waste heat still lower the cost?', f'Yes. In the example the operating cost falls by {pct:.0f} %, because the recovered heat replaces expensive backup heat.'),
       chapters=[dict(h='Hydrogen is made when power is cheap', t='The plant must make 300 kg in four hours. It runs at full power in the two cheapest hours and stops in the most expensive one. The number in brackets is the power price in EUR per MWh.', x='', y='Electrolyzer, MW', yr=[0, 7], bar=1, dec=1, traces=[bars('Electrolyzer', hours, [p['electrolyzer_mw'] for p in q])]),

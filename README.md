@@ -23,6 +23,10 @@ of hydrogen. All inputs are synthetic; this is an educational example, **not a
 validated design, measured plant, reproduction of a thesis, or investment
 recommendation**.
 
+![Animated chart: electrolyzer power and heat supply in four hours with different power prices](figures/animation.gif)
+
+*`python animate.py` draws this figure from the model. It needs Matplotlib.*
+
 ## New to the topic? Start here
 
 An electrolyzer turns part of its electricity into heat. A heat pump can lift this heat to a useful temperature for district heating. This model decides hour by hour when to make hydrogen and when to use the heat.

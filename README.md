@@ -1,5 +1,13 @@
 # Electrolyzer waste heat for district energy
 
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
+[![Portfolio](https://img.shields.io/badge/portfolio-12%20projects-1f5fa8)](https://github.com/errajat060/energy-modelling-projects)
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](model.py)
+[![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)](requirements.txt)
+[![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?logo=scipy&logoColor=white)](requirements.txt)
+[![Solver: HiGHS](https://img.shields.io/badge/solver-HiGHS-2e7d32)](https://highs.dev)
+[![GAMS](https://img.shields.io/badge/GAMS-1f4e79)](gams)
+
 An original, small linear optimization model explores how an electrolyzer and
 a heat pump can serve a district-heating demand while producing a fixed amount
 of hydrogen. All inputs are synthetic; this is an educational example, **not a

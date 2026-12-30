@@ -1,12 +1,21 @@
 # Electrolyzer waste heat for district energy
 
+**Rajat Kumar**, M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg
+
+**Portfolio and contact:** [Energy modelling projects](https://github.com/errajat060/energy-modelling-projects) · [LinkedIn](https://www.linkedin.com/in/rajat-k-914028201/) · [ResearchGate](https://www.researchgate.net/profile/Rajat-Kumar-88) · [ORCID](https://orcid.org/0009-0009-8115-8099)
+
+[![Tests](https://github.com/errajat060/electrolyzer-waste-heat-district-energy/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/electrolyzer-waste-heat-district-energy/actions/workflows/tests.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
+[![Cite this work](https://img.shields.io/badge/cite-CITATION.cff-blue)](CITATION.cff)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0009--8115--8099-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-8115-8099)
 [![Portfolio](https://img.shields.io/badge/portfolio-12%20projects-1f5fa8)](https://github.com/errajat060/energy-modelling-projects)
+
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](model.py)
 [![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)](requirements.txt)
 [![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?logo=scipy&logoColor=white)](requirements.txt)
 [![Solver: HiGHS](https://img.shields.io/badge/solver-HiGHS-2e7d32)](https://highs.dev)
 [![GAMS](https://img.shields.io/badge/GAMS-1f4e79)](gams)
+[![Solver: CPLEX](https://img.shields.io/badge/solver-CPLEX-052FAD)](gams)
 
 An original, small linear optimization model explores how an electrolyzer and
 a heat pump can serve a district-heating demand while producing a fixed amount
@@ -14,7 +23,33 @@ of hydrogen. All inputs are synthetic; this is an educational example, **not a
 validated design, measured plant, reproduction of a thesis, or investment
 recommendation**.
 
-## Run
+## New to the topic? Start here
+
+An electrolyzer turns part of its electricity into heat. A heat pump can lift this heat to a useful temperature for district heating. This model decides hour by hour when to make hydrogen and when to use the heat.
+
+**Guess first:** The hydrogen amount is fixed. Can the waste heat still lower the cost?
+
+<details>
+<summary>Show the answer</summary>
+
+Yes. In the example the operating cost falls by 21 %, because the recovered heat replaces expensive backup heat.
+
+</details>
+
+## Results
+
+| Example | With heat recovery | Without |
+|---|---:|---:|
+| Hydrogen, kg | 300 | 300 |
+| Heat from the heat pump, MWh | 3.65 | 0 |
+| Backup heat, MWh | 2.35 | 6.00 |
+| Operating cost, EUR | 1003 | 1272 |
+
+Python with HiGHS and GAMS with CPLEX find the same plan. The cost of buying the heat pump is not included.
+
+These numbers come from the example in this repository, not from a real plant.
+
+## Run it
 
 The Python implementation requires Python 3.10+ and the packages in
 `requirements.txt`. SciPy calls the HiGHS linear-programming solver.
@@ -119,7 +154,7 @@ capital costs, taxes, emissions, and uncertainty. Backup heat cost is an
 all-in variable cost per MWh delivered. The model neither verifies equipment
 performance nor establishes commercial feasibility.
 
-## Inspiration and reference audit
+## Where the question comes from
 
 Topical inspiration: Vilma Saranpää, *Electrolyser waste heat utilization in
 district heating applications, techno-economic optimization study*, Aalto
@@ -161,7 +196,20 @@ runtime dependencies. No MATLAB, Excel, or VS Code execution is claimed for
 this project. The software listed above has its own license terms; the
 project's MIT license does not replace them.
 
-## Licensing and publication
+## Limits
+
+- All prices and demands are made up, and only four hours are modelled.
+- Constant efficiency and heat-pump performance; temperatures are not checked.
+- No investment cost, heat storage or network losses.
+
+## The other small models in this series
+
+- [How does compressed hydrogen warm during vessel refueling?](https://github.com/errajat060/compressed-hydrogen-bunkering)
+- [Offshore wind to hydrogen: water-aware dispatch](https://github.com/errajat060/offshore-wind-hydrogen-water)
+- [Hydrogen direct reduction: a simplified balance](https://github.com/errajat060/hydrogen-dri-steel-balance)
+- [Solar–hydrogen microgrid sizing](https://github.com/errajat060/solar-hydrogen-microgrid-sizing)
+
+## Licence
 
 The [MIT License](LICENSE) applies to the original project code, copyright
 2026 Rajat Kumar. Third-party material and dependencies retain their own rights

@@ -6,6 +6,7 @@
 
 [![Tests](https://github.com/errajat060/electrolyzer-waste-heat-district-energy/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/electrolyzer-waste-heat-district-energy/actions/workflows/tests.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
+[![Animated page](https://img.shields.io/badge/open-animated%20page-d9730d)](https://errajat060.github.io/electrolyzer-waste-heat-district-energy/)
 [![Cite this work](https://img.shields.io/badge/cite-CITATION.cff-blue)](CITATION.cff)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--8115--8099-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-8115-8099)
 [![Portfolio](https://img.shields.io/badge/portfolio-12%20projects-1f5fa8)](https://github.com/errajat060/energy-modelling-projects)
@@ -26,6 +27,8 @@ recommendation**.
 ## New to the topic? Start here
 
 An electrolyzer turns part of its electricity into heat. A heat pump can lift this heat to a useful temperature for district heating. This model decides hour by hour when to make hydrogen and when to use the heat.
+
+**[Open the animated page](https://errajat060.github.io/electrolyzer-waste-heat-district-energy/)**: charts, sliders and a 3D view in the browser, no installation. `python reading_page.py` builds it from the model.
 
 **Guess first:** The hydrogen amount is fixed. Can the waste heat still lower the cost?
 

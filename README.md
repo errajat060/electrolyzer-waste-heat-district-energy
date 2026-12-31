@@ -228,6 +228,11 @@ project's MIT license does not replace them.
 - [How much electricity does iron from hydrogen need?](https://github.com/errajat060/hydrogen-dri-steel-balance)
 - [How big must a solar and hydrogen island grid be?](https://github.com/errajat060/solar-hydrogen-microgrid-sizing)
 
+## Questions and thanks
+
+- **A question or a mistake?** [Open an issue](https://github.com/errajat060/electrolyzer-waste-heat-district-energy/issues/new) or [write to me from my website](https://errajat060.github.io/energy-modelling-projects/#write).
+- **Was it useful?** A star helps other people find it. If you use a number, a figure or code, please cite it: GitHub shows "Cite this repository" on the right.
+
 ## Licence
 
 The [MIT License](LICENSE) applies to the original project code, copyright

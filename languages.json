@@ -1,9 +1,11 @@
 {
  "# EUR saved in four hours": [
   "# EUR in vier Stunden gespart",
-  "# EUR risparmiati in quattro ore"
+  "# EUR risparmiati in quattro ore",
+  "ਚਾਰ ਘੰਟਿਆਂ ’ਚ # ਯੂਰੋ ਦੀ ਬੱਚਤ"
  ],
  "# EUR/MWh": [
+  "=",
   "=",
   "="
  ],
@@ -17,7 +19,8 @@
  ],
  "# kWh per kg": [
   "# kWh pro kg",
-  "# kWh per kg"
+  "# kWh per kg",
+  "ਇੱਕ ਕਿਲੋ ਲਈ # ਯੂਨਿਟ"
  ],
  "#, #, # and # EUR/MWh": [
   "#, #, # und # EUR/MWh",
@@ -29,87 +32,108 @@
  ],
  ", M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg. I built this small model to learn the topic. The inputs are made up and I have not checked it against measurements.": [
   ", Masterstudium Power Engineering, BTU Cottbus-Senftenberg. Ich habe dieses kleine Modell gebaut, um das Thema zu lernen. Die Eingaben sind erfunden und ich habe es nicht mit Messungen verglichen.",
-  ", studi magistrali in Power Engineering, BTU Cottbus-Senftenberg. Ho costruito questo piccolo modello per imparare l'argomento. I dati sono inventati e non l'ho confrontato con misure."
+  ", studi magistrali in Power Engineering, BTU Cottbus-Senftenberg. Ho costruito questo piccolo modello per imparare l'argomento. I dati sono inventati e non l'ho confrontato con misure.",
+  ", ਪਾਵਰ ਇੰਜੀਨੀਅਰਿੰਗ ’ਚ ਮਾਸਟਰ ਦੀ ਪੜ੍ਹਾਈ, BTU Cottbus-Senftenberg। ਇਹ ਛੋਟਾ ਨਮੂਨਾ ਸਿੱਖਣ ਲਈ ਬਣਾਇਆ ਆ। ਇਸ ਦੇ ਅੰਕੜੇ ਮੰਨੇ ਹੋਏ ਨੇ, ਤੇ ਅਸਲੀ ਮਸ਼ੀਨ ਨਾਲ ਮਿਲਾਏ ਨਹੀਂ ਗਏ।"
  ],
  "Aalto University, #": [
+  "=",
   "=",
   "="
  ],
  "All projects and case studies": [
   "Alle Projekte und Fallstudien",
-  "Tutti i progetti e casi di studio"
+  "Tutti i progetti e casi di studio",
+  "ਸਾਰੇ ਪ੍ਰੋਜੈਕਟ ਪੰਜਾਬੀ ’ਚ"
  ],
  "All results in #D": [
   "Alle Ergebnisse in #D",
-  "Tutti i risultati in #D"
+  "Tutti i risultati in #D",
+  "ਸਾਰੇ ਨਤੀਜੇ #D ਤਸਵੀਰ ’ਚ"
  ],
  "Backup heat": [
   "Ersatzwärme",
-  "Calore di riserva"
+  "Calore di riserva",
+  "ਦੂਜੀ ਗਰਮੀ"
  ],
  "By": [
   "Von",
-  "Di"
+  "Di",
+  "ਲੇਖਕ:"
  ],
  "Can the waste heat of an electrolyzer warm homes?": [
   "Kann die Abwärme eines Elektrolyseurs Wohnungen heizen?",
-  "Il calore di scarto di un elettrolizzatore può scaldare le case?"
+  "Il calore di scarto di un elettrolizzatore può scaldare le case?",
+  "ਕੀ ਹਾਈਡ੍ਰੋਜਨ ਮਸ਼ੀਨ ਦੀ ਵਾਧੂ ਗਰਮੀ ਨਾਲ ਘਰ ਗਰਮ ਹੋ ਸਕਦੇ ਨੇ?"
  ],
  "Change the price of backup heat and the performance of the heat pump. A performance of # means # units of heat from # unit of electricity.": [
   "Ändern Sie den Preis der Ersatzwärme und die Leistungszahl der Wärmepumpe. Eine Leistungszahl von # bedeutet # Einheiten Wärme aus # Einheit Strom.",
-  "Cambiate il prezzo del calore di riserva e il rendimento della pompa di calore. Un rendimento di # significa # unità di calore da # unità di elettricità."
+  "Cambiate il prezzo del calore di riserva e il rendimento della pompa di calore. Un rendimento di # significa # unità di calore da # unità di elettricità.",
+  "ਦੂਜੀ ਗਰਮੀ ਦੀ ਕੀਮਤ ਤੇ ਹੀਟ ਪੰਪ ਦੀ ਤਾਕਤ ਬਦਲ ਕੇ ਦੇਖੋ। ਤਾਕਤ # ਦਾ ਮਤਲਬ ਆ # ਯੂਨਿਟ ਗਰਮੀ, # ਯੂਨਿਟ ਬਿਜਲੀ ਤੋਂ।"
  ],
  "Charts": [
   "Kurven",
-  "Grafici"
+  "Grafici",
+  "ਤਸਵੀਰਾਂ"
  ],
  "Code and references": [
   "Code und Quellen",
-  "Codice e fonti"
+  "Codice e fonti",
+  "ਕੋਡ ਤੇ ਸਰੋਤ"
  ],
  "EUR for four hours": [
   "EUR für vier Stunden",
-  "EUR per quattro ore"
+  "EUR per quattro ore",
+  "ਚਾਰ ਘੰਟਿਆਂ ਲਈ ਯੂਰੋ"
  ],
  "EUR/MWh": [
+  "=",
   "=",
   "="
  ],
  "Electrolyser waste heat utilization in district heating applications, techno-economic optimization study": [
   "=",
+  "=",
   "="
  ],
  "Electrolyzer": [
   "Elektrolyseur",
-  "Elettrolizzatore"
+  "Elettrolizzatore",
+  "ਹਾਈਡ੍ਰੋਜਨ ਮਸ਼ੀਨ"
  ],
  "Electrolyzer, MW": [
   "Elektrolyseur, MW",
-  "Elettrolizzatore, MW"
+  "Elettrolizzatore, MW",
+  "ਹਾਈਡ੍ਰੋਜਨ ਮਸ਼ੀਨ, MW"
  ],
  "Good to know": [
   "Hinweise",
-  "Note"
+  "Note",
+  "ਯਾਦ ਰੱਖੋ"
  ],
  "Guess first: the hydrogen amount is fixed. Can the waste heat still lower the cost?": [
   "Raten Sie zuerst: Die Wasserstoffmenge ist fest. Kann die Abwärme die Kosten trotzdem senken?",
-  "Provate a indovinare: la quantità di idrogeno è fissa. Il calore di scarto può comunque ridurre il costo?"
+  "Provate a indovinare: la quantità di idrogeno è fissa. Il calore di scarto può comunque ridurre il costo?",
+  "ਪਹਿਲਾਂ ਸੋਚੋ: ਹਾਈਡ੍ਰੋਜਨ ਓਨੀ ਹੀ ਬਣਨੀ ਆ। ਕੀ ਵਾਧੂ ਗਰਮੀ ਫਿਰ ਵੀ ਖ਼ਰਚਾ ਘਟਾ ਸਕਦੀ ਆ?"
  ],
  "Heat demand": [
   "Wärmebedarf",
-  "Domanda di calore"
+  "Domanda di calore",
+  "ਗਰਮੀ ਦੀ ਲੋੜ"
  ],
  "Heat pump": [
   "Wärmepumpe",
-  "Pompa di calore"
+  "Pompa di calore",
+  "ਹੀਟ ਪੰਪ"
  ],
  "Heat pump performance": [
   "Leistungszahl der Wärmepumpe",
-  "Rendimento della pompa di calore"
+  "Rendimento della pompa di calore",
+  "ਹੀਟ ਪੰਪ ਦੀ ਤਾਕਤ"
  ],
  "Heat, MW": [
   "Wärme, MW",
-  "Calore, MW"
+  "Calore, MW",
+  "ਗਰਮੀ, MW"
  ],
  "Heating value of hydrogen (HHV)": [
   "Brennwert von Wasserstoff",
@@ -117,15 +141,18 @@
  ],
  "Hour # (# EUR)": [
   "Stunde # (# EUR)",
-  "Ora # (# EUR)"
+  "Ora # (# EUR)",
+  "ਘੰਟਾ # (# ਯੂਰੋ)"
  ],
  "Hydrogen is made when power is cheap": [
   "Wasserstoff entsteht, wenn Strom billig ist",
-  "L'idrogeno si produce quando l'elettricità costa poco"
+  "L'idrogeno si produce quando l'elettricità costa poco",
+  "ਹਾਈਡ੍ਰੋਜਨ ਉਦੋਂ ਬਣਦੀ ਆ ਜਦੋਂ ਬਿਜਲੀ ਸਸਤੀ ਹੋਵੇ"
  ],
  "I made this on my own, outside my courses. Nobody has peer reviewed it and it is not a university publication, so please do not use it for design or investment decisions.": [
   "Ich habe das selbstständig gemacht, außerhalb meiner Kurse. Es ist nicht von Fachleuten begutachtet und keine Veröffentlichung der Universität. Bitte nutzen Sie es nicht für Planung oder Investitionen.",
-  "L'ho fatto da solo, fuori dai miei corsi. Non ha avuto una revisione tra pari e non è una pubblicazione universitaria. Per favore non usatelo per progetti o investimenti."
+  "L'ho fatto da solo, fuori dai miei corsi. Non ha avuto una revisione tra pari e non è una pubblicazione universitaria. Per favore non usatelo per progetti o investimenti.",
+  "ਇਹ ਕੰਮ ਪੜ੍ਹਾਈ ਤੋਂ ਵੱਖ, ਆਪਣੇ ਆਪ ਕੀਤਾ ਆ। ਕਿਸੇ ਮਾਹਿਰ ਨੇ ਇਸ ਦੀ ਪਰਖ ਨਹੀਂ ਕੀਤੀ ਤੇ ਇਹ ਯੂਨੀਵਰਸਿਟੀ ਦਾ ਪ੍ਰਕਾਸ਼ਨ ਨਹੀਂ। ਇਸ ਲਈ ਇਸ ਦੇ ਸਹਾਰੇ ਕੋਈ ਕਾਰਖ਼ਾਨਾ ਨਾ ਬਣਾਓ ਤੇ ਪੈਸਾ ਨਾ ਲਾਓ।"
  ],
  "Input": [
   "Eingabe",
@@ -137,6 +164,7 @@
  ],
  "LinkedIn": [
   "=",
+  "=",
   "="
  ],
  "NREL presentation, slide #": [
@@ -145,27 +173,33 @@
  ],
  "ORCID": [
   "=",
+  "=",
   "="
  ],
  "Only four hours are modelled. Temperatures, heat storage, network losses, start-up and the investment cost are missing.": [
   "Nur vier Stunden sind modelliert. Temperaturen, Wärmespeicher, Netzverluste, Anfahren und Investitionskosten fehlen.",
-  "Sono modellate solo quattro ore. Mancano temperature, accumulo di calore, perdite di rete, avviamento e costo di investimento."
+  "Sono modellate solo quattro ore. Mancano temperature, accumulo di calore, perdite di rete, avviamento e costo di investimento.",
+  "ਸਿਰਫ਼ ਚਾਰ ਘੰਟਿਆਂ ਦਾ ਹਿਸਾਬ ਆ। ਤਾਪਮਾਨ, ਗਰਮੀ ਸਾਂਭਣਾ, ਪਾਈਪਾਂ ’ਚ ਨੁਕਸਾਨ, ਮਸ਼ੀਨ ਚਾਲੂ ਕਰਨਾ ਤੇ ਖ਼ਰੀਦਣ ਦਾ ਖ਼ਰਚਾ ਇਸ ’ਚ ਨਹੀਂ।"
  ],
  "Operating cost": [
   "Betriebskosten",
-  "Costo di esercizio"
+  "Costo di esercizio",
+  "ਚਲਾਉਣ ਦਾ ਖ਼ਰਚਾ"
  ],
  "Part of the electricity in an electrolyzer ends up as heat. A heat pump could make it warm enough for district heating. I plan four hours to see what that saves.": [
   "Ein Teil des Stroms in einem Elektrolyseur wird zu Wärme. Eine Wärmepumpe könnte sie warm genug für Fernwärme machen. Ich plane vier Stunden, um zu sehen, was das spart.",
-  "Una parte dell'elettricità in un elettrolizzatore diventa calore. Una pompa di calore potrebbe portarlo alla temperatura del teleriscaldamento. Pianifico quattro ore per vedere quanto si risparmia."
+  "Una parte dell'elettricità in un elettrolizzatore diventa calore. Una pompa di calore potrebbe portarlo alla temperatura del teleriscaldamento. Pianifico quattro ore per vedere quanto si risparmia.",
+  "ਹਾਈਡ੍ਰੋਜਨ ਮਸ਼ੀਨ ’ਚ ਕੁਝ ਬਿਜਲੀ ਗਰਮੀ ਬਣ ਜਾਂਦੀ ਆ। ਹੀਟ ਪੰਪ ਇਸ ਗਰਮੀ ਨੂੰ ਸ਼ਹਿਰ ਦੇ ਘਰਾਂ ਲਈ ਕਾਫ਼ੀ ਗਰਮ ਕਰ ਸਕਦਾ ਆ। ਇੱਥੇ ਚਾਰ ਘੰਟਿਆਂ ਦਾ ਹਿਸਾਬ ਆ ਕਿ ਕਿੰਨੀ ਬੱਚਤ ਹੁੰਦੀ ਆ।"
  ],
  "Parts of this page": [
   "Teile dieser Seite",
-  "Parti di questa pagina"
+  "Parti di questa pagina",
+  "ਇਸ ਸਫ਼ੇ ਦੇ ਹਿੱਸੇ"
  ],
  "Play again": [
   "Noch einmal",
-  "Ripeti"
+  "Ripeti",
+  "ਫਿਰ ਚਲਾਓ"
  ],
  "Power prices": [
   "Strompreise",
@@ -173,27 +207,33 @@
  ],
  "Price of backup heat, EUR per MWh": [
   "Preis der Ersatzwärme, EUR pro MWh",
-  "Prezzo del calore di riserva, EUR per MWh"
+  "Prezzo del calore di riserva, EUR per MWh",
+  "ਦੂਜੀ ਗਰਮੀ ਦੀ ਕੀਮਤ, ਯੂਰੋ/MWh"
  ],
  "Prices": [
   "Preise",
-  "Prezzi"
+  "Prezzi",
+  "ਭਾਅ"
  ],
  "Programs": [
   "Programme",
-  "Programmi"
+  "Programmi",
+  "ਪ੍ਰੋਗਰਾਮ"
  ],
  "Rajat Kumar": [
   "=",
-  "="
+  "=",
+  "ਰਜੱਤ ਕੁਮਾਰ"
  ],
  "ResearchGate": [
+  "=",
   "=",
   "="
  ],
  "Saved, EUR": [
   "Gespart, EUR",
-  "Risparmio, EUR"
+  "Risparmio, EUR",
+  "ਬੱਚਤ, ਯੂਰੋ"
  ],
  "Source": [
   "Quelle",
@@ -201,47 +241,58 @@
  ],
  "Sources": [
   "Quellen",
-  "Fonti"
+  "Fonti",
+  "ਸਰੋਤ"
  ],
  "Text, figures and code: MIT licence.": [
   "Text, Bilder und Code: MIT-Lizenz.",
-  "Testo, figure e codice: licenza MIT."
+  "Testo, figure e codice: licenza MIT.",
+  "ਲਿਖਤ, ਤਸਵੀਰਾਂ ਤੇ ਕੋਡ: MIT ਲਾਇਸੈਂਸ।"
  ],
  "Thank you to the author. I took only the topic from this work. The model, the numbers and the text here are my own.": [
   "Danke an die Autorin oder den Autor. Ich habe aus dieser Arbeit nur das Thema übernommen. Modell, Zahlen und Text hier sind von mir.",
-  "Grazie all'autore o all'autrice. Da questo lavoro ho preso solo il tema. Il modello, i numeri e il testo qui sono miei."
+  "Grazie all'autore o all'autrice. Da questo lavoro ho preso solo il tema. Il modello, i numeri e il testo qui sono miei.",
+  "ਲੇਖਕ ਦਾ ਧੰਨਵਾਦ। ਇਸ ਕੰਮ ਤੋਂ ਸਿਰਫ਼ ਵਿਸ਼ਾ ਲਿਆ ਆ। ਹਿਸਾਬ, ਅੰਕੜੇ ਤੇ ਲਿਖਤ ਮੇਰੇ ਆਪਣੇ ਨੇ।"
  ],
  "The cost falls from # to # EUR": [
   "Die Kosten sinken von # auf # EUR",
-  "Il costo scende da # a # EUR"
+  "Il costo scende da # a # EUR",
+  "ਖ਼ਰਚਾ # ਤੋਂ ਘਟ ਕੇ # ਯੂਰੋ ਹੋ ਜਾਂਦਾ ਆ"
  ],
  "The heat pump covers # of # MWh of heat": [
   "Die Wärmepumpe deckt # von # MWh Wärme",
-  "La pompa di calore copre # dei # MWh di calore"
+  "La pompa di calore copre # dei # MWh di calore",
+  "ਹੀਟ ਪੰਪ # MWh ਗਰਮੀ ਦਿੰਦਾ ਆ, ਕੁੱਲ # MWh ’ਚੋਂ"
  ],
  "The plant must make # kg in four hours. It runs at full power in the two cheapest hours and stops in the most expensive one. The number in brackets is the power price in EUR per MWh.": [
   "Die Anlage muss in vier Stunden # kg machen. Sie läuft in den zwei billigsten Stunden voll und steht in der teuersten still. Die Zahl in Klammern ist der Strompreis in EUR pro MWh.",
-  "L'impianto deve produrre # kg in quattro ore. Lavora a piena potenza nelle due ore più economiche e si ferma in quella più cara. Il numero tra parentesi è il prezzo dell'elettricità in EUR per MWh."
+  "L'impianto deve produrre # kg in quattro ore. Lavora a piena potenza nelle due ore più economiche e si ferma in quella più cara. Il numero tra parentesi è il prezzo dell'elettricità in EUR per MWh.",
+  "ਚਾਰ ਘੰਟਿਆਂ ’ਚ # ਕਿਲੋ ਬਣਾਉਣੀ ਆ। ਦੋ ਸਭ ਤੋਂ ਸਸਤੇ ਘੰਟਿਆਂ ’ਚ ਮਸ਼ੀਨ ਪੂਰੀ ਚੱਲਦੀ ਆ, ਤੇ ਸਭ ਤੋਂ ਮਹਿੰਗੇ ਘੰਟੇ ’ਚ ਬੰਦ ਰਹਿੰਦੀ ਆ। ਬਰੈਕਟ ’ਚ ਇੱਕ ਮੈਗਾਵਾਟ ਘੰਟੇ ਬਿਜਲੀ ਦਾ ਭਾਅ ਯੂਰੋ ’ਚ ਆ।"
  ],
  "These are only the running costs of four hours. The heat pump itself also costs money, and I have not included that.": [
   "Das sind nur die Betriebskosten von vier Stunden. Auch die Wärmepumpe selbst kostet Geld, und das ist hier nicht enthalten.",
-  "Questi sono solo i costi di esercizio di quattro ore. Anche la pompa di calore costa, e questo non è incluso."
+  "Questi sono solo i costi di esercizio di quattro ore. Anche la pompa di calore costa, e questo non è incluso.",
+  "ਇਹ ਸਿਰਫ਼ ਚਾਰ ਘੰਟੇ ਚਲਾਉਣ ਦਾ ਖ਼ਰਚਾ ਆ। ਹੀਟ ਪੰਪ ਖ਼ਰੀਦਣ ’ਤੇ ਵੀ ਪੈਸੇ ਲੱਗਦੇ ਨੇ, ਤੇ ਉਹ ਇੱਥੇ ਨਹੀਂ ਗਿਣੇ।"
  ],
  "This surface shows all slider settings at once. You can drag it around. The orange point is your current setting.": [
   "Diese Fläche zeigt alle Einstellungen der Regler auf einmal. Zum Drehen ziehen. Der orange Punkt ist Ihre aktuelle Einstellung.",
-  "Questa superficie mostra tutte le posizioni dei cursori insieme. Potete ruotarla trascinandola. Il punto arancione è la vostra scelta attuale."
+  "Questa superficie mostra tutte le posizioni dei cursori insieme. Potete ruotarla trascinandola. Il punto arancione è la vostra scelta attuale.",
+  "ਇਹ ਤਸਵੀਰ ਦੋਵਾਂ ਬਟਨਾਂ ਦੇ ਸਾਰੇ ਨਤੀਜੇ ਦਿਖਾਉਂਦੀ ਆ। ਇਸ ਨੂੰ ਉਂਗਲ ਨਾਲ ਘੁਮਾ ਸਕਦੇ ਹੋ। ਸੰਤਰੀ ਬਿੰਦੂ ਤੁਹਾਡੀ ਚੋਣ ਆ।"
  ],
  "Try it": [
   "Testen",
-  "Provate"
+  "Provate",
+  "ਅਜ਼ਮਾਓ"
  ],
  "Try it yourself": [
   "Probieren Sie es aus",
-  "Provate voi"
+  "Provate voi",
+  "ਆਪ ਅਜ਼ਮਾਓ"
  ],
  "Turn once": [
   "Einmal drehen",
-  "Ruota una volta"
+  "Ruota una volta",
+  "ਇੱਕ ਵਾਰ ਘੁਮਾਓ"
  ],
  "Usable share of the waste heat": [
   "Nutzbarer Anteil der Abwärme",
@@ -253,31 +304,38 @@
  ],
  "Vilma Saranpää": [
   "=",
+  "=",
   "="
  ],
  "Waste heat only exists while the electrolyzer runs, and the model has no heat storage. Backup heat fills the gaps.": [
   "Abwärme gibt es nur, solange der Elektrolyseur läuft, und das Modell hat keinen Wärmespeicher. Ersatzwärme füllt die Lücken.",
-  "Il calore di scarto esiste solo mentre l'elettrolizzatore lavora, e il modello non ha un accumulo di calore. Il calore di riserva riempie i vuoti."
+  "Il calore di scarto esiste solo mentre l'elettrolizzatore lavora, e il modello non ha un accumulo di calore. Il calore di riserva riempie i vuoti.",
+  "ਵਾਧੂ ਗਰਮੀ ਤਾਂ ਹੀ ਹੁੰਦੀ ਆ ਜਦੋਂ ਮਸ਼ੀਨ ਚੱਲੇ, ਤੇ ਇਸ ਹਿਸਾਬ ’ਚ ਗਰਮੀ ਸਾਂਭੀ ਨਹੀਂ ਜਾਂਦੀ। ਬਾਕੀ ਸਮੇਂ ਦੂਜਾ ਹੀਟਰ ਗਰਮੀ ਦਿੰਦਾ ਆ।"
  ],
  "What the model leaves out": [
   "Was im Modell fehlt",
-  "Che cosa manca nel modello"
+  "Che cosa manca nel modello",
+  "ਇਸ ਹਿਸਾਬ ’ਚ ਕੀ ਨਹੀਂ ਆ"
  ],
  "Whose work inspired this": [
   "Welche Arbeit mich angeregt hat",
-  "Il lavoro che mi ha ispirato"
+  "Il lavoro che mi ha ispirato",
+  "ਇਹ ਵਿਚਾਰ ਕਿਸ ਦੇ ਕੰਮ ਤੋਂ ਆਇਆ"
  ],
  "With heat pump": [
   "Mit Wärmepumpe",
-  "Con pompa di calore"
+  "Con pompa di calore",
+  "ਹੀਟ ਪੰਪ ਨਾਲ"
  ],
  "Without heat pump": [
   "Ohne Wärmepumpe",
-  "Senza pompa di calore"
+  "Senza pompa di calore",
+  "ਬਿਨਾਂ ਹੀਟ ਪੰਪ"
  ],
  "Yes. In the example the operating cost falls by # %, because the recovered heat replaces expensive backup heat.": [
   "Ja. Im Beispiel sinken die Betriebskosten um # %, weil die genutzte Abwärme teure Ersatzwärme ersetzt.",
-  "Sì. Nell'esempio il costo di esercizio scende del # %, perché il calore recuperato sostituisce calore di riserva costoso."
+  "Sì. Nell'esempio il costo di esercizio scende del # %, perché il calore recuperato sostituisce calore di riserva costoso.",
+  "ਹਾਂ। ਮਿਸਾਲ ’ਚ ਚਲਾਉਣ ਦਾ ਖ਼ਰਚਾ # % ਘਟਦਾ ਆ, ਕਿਉਂਕਿ ਵਾਧੂ ਗਰਮੀ ਮਹਿੰਗੀ ਗਰਮੀ ਦੀ ਥਾਂ ਲੈ ਲੈਂਦੀ ਆ।"
  ],
  "own assumption": [
   "eigene Annahme",

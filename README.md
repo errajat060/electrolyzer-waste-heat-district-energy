@@ -8,6 +8,8 @@
 
 **[Watch how it works in three steps](https://errajat060.github.io/energy-modelling-projects/#watch-electrolyzer-waste-heat-district-energy)** · [Interactive hub with all projects and case studies](https://errajat060.github.io/energy-modelling-projects/hub/)
 
+**A new small model on this topic:** [Does a liquid carrier save energy on the road?](https://errajat060.github.io/energy-modelling-projects/hub/#study-carrier) A first estimate with sliders, code and limits.
+
 **Solver check:** on 31 December 2026 I solved the GAMS model again with CPLEX, HiGHS, CBC, SoPlex, CONOPT and IPOPT. The optimum was the same each time. [Check report](https://github.com/errajat060/energy-modelling-projects/blob/main/CHECKS.md)
 
 [![Tests](https://github.com/errajat060/electrolyzer-waste-heat-district-energy/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/electrolyzer-waste-heat-district-energy/actions/workflows/tests.yml)

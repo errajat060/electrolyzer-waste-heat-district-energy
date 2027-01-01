@@ -100,7 +100,7 @@ fixed recovery example, not the no-recovery baseline or arbitrary scenarios;
 if inputs are edited in one implementation, update the other too. A different
 optimal dispatch can exist for other inputs even when objectives match.
 
-On the current Mac, GAMS 55.1.0 and CPLEX 22.2.0.1 solved this example with
+GAMS 55.1.0 and CPLEX 22.2.0.1 solved this example with
 their **demo license, for demonstration/instruction only and no commercial
 use**. The calculated objective and every dispatch value agreed with SciPy
 HiGHS. GAMS, CPLEX and their licenses are separate from this project's MIT
@@ -189,14 +189,16 @@ Project portfolio credit: [Rajat Kumar (ORCID 0009-0009-8115-8099)](https://orci
 
 ## Software and contributions
 
+<details>
+<summary>Show the software and versions</summary>
+
 Rajat Kumar is the copyright holder of the original project code. GitHub
 Copilot assisted with code and documentation drafting, execution, and
 verification. The work of Saranpää is the topic source, not a software or
 data contribution to this project.
 
-The following tools were actually used during development or verification
-on macOS; versions describe the checked local environment, not minimum
-requirements:
+The following tools were actually used during development or verification.
+Versions are the ones that were checked, not minimum requirements:
 
 | Software | Verified version | Role |
 |---|---|---|
@@ -214,6 +216,8 @@ solvers. Curl and pypdf were used for reference checking and are not project
 runtime dependencies. No MATLAB, Excel, or VS Code execution is claimed for
 this project. The software listed above has its own license terms; the
 project's MIT license does not replace them.
+
+</details>
 
 ## Limits
 
